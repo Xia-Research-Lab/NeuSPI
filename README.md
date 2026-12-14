@@ -5,7 +5,7 @@ NeuSPI is a PyTorch implementation for reconstructing dynamic scenes from single
 ---
 
 ## News
-
+* [2026.12] Preprint describing our work is now online: https://arxiv.org/abs/2612.18895.
 * [2026.06] GitHub repository initialized.
 * [2026.06] Code structure updated: experiment entrypoints live in `reconstruction/`, utilities live in `utils/`, and training parameters are managed through `config.yml`.
 
@@ -198,4 +198,14 @@ NeuSPI-release/
 
 ## Citation
 
-If this code supports your research, please cite the associated project or publication when available.
+If this code supports your research, please cite our arXiv paper:
+
+@misc{sun2026neuralsinglepixelimagingturning,
+      title={Neural Single-Pixel Imaging Turning Motion into Information with Sub-Pixel Precision}, 
+      author={Yunong Sun and Joonhyuk Seo and Fei Xia},
+      year={2026},
+      eprint={2612.18895},
+      archivePrefix={arXiv},
+      primaryClass={physics.optics},
+      url={https://arxiv.org/abs/2612.18895}, 
+}
