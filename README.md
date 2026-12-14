@@ -30,7 +30,7 @@ Precision</h1>
 
 ## 🔥 News
 
-* [2026.12] Preprint and code are released on *Arxiv* and *Github*. 
+* [2026.12] The [preprint](https://arxiv.org/abs/2612.18895) and [code](https://github.com/Xia-Research-Lab/NeuSPI) are now available.
 * [2026.10] NeuSPI is accepted as an *Oral Presenation* on *SPIE Photonics West 2027*.
 
 ## 🗺️ Overview
@@ -175,6 +175,15 @@ Runtime arguments such as `--data`, `--subset`, `--scale`, and `--windows` are i
 
 ## 🎓 Citations
 If our code helps your research or work, please consider citing our paper.
-```bibtex
 
+```bibtex
+@misc{sun2026neuralsinglepixelimagingturning,
+      title={Neural Single-Pixel Imaging Turning Motion into Information with Sub-Pixel Precision},
+      author={Yunong Sun and Joonhyuk Seo and Fei Xia},
+      year={2026},
+      eprint={2612.18895},
+      archivePrefix={arXiv},
+      primaryClass={physics.optics},
+      url={https://arxiv.org/abs/2612.18895},
+}
 ```
