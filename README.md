@@ -62,7 +62,7 @@ experiments/32x32_RandomBinary_S10240_RgbNeurons
 
 ## 🎬 Demos
 
-[Open the three demos in Google Colab](https://colab.research.google.com/github/Xia-Research-Lab/NeuSPI/blob/main/NeuSPI_colab_demo.ipynb) or [download the notebook](./NeuSPI_colab_demo.ipynb). Run the notebook with a GPU to view Dog first-frame comparisons, Statue animations and NeuSPI motion tracking, and 1× and 2× RGB Neurons reconstructions.
+[Open the three demos in Google Colab](https://colab.research.google.com/github/Xia-Research-Lab/NeuSPI/blob/main/NeuSPI_colab_demo.ipynb) or [download the notebook](./NeuSPI_colab_demo.ipynb). **Use stronger GPU resources to improve the reconstruction speed if available (10/20 mins with T4/L4 GPU in Colab).** Run the notebook with a GPU to view Dog first-frame comparisons, Statue animations and NeuSPI motion tracking, and 1× and 2× RGB Neurons reconstructions.
 
 <span id="Demo1"></span>
 ### 🫨 Auto-Stabilized Single-Pixel Imaging
