@@ -264,7 +264,7 @@ class TCNNHashGridCameraPoseNet(nn.Module):
         #     self.pe = PositionalEncoding(pe_lev)
         
 
-        self.encoding = tcnn.Encoding(1, encoding_kwargs)
+        self.encoding = tcnn.Encoding(1, encoding_kwargs, seed=cfg.SEED)
         layers = [self.encoding]
 
         
@@ -377,7 +377,13 @@ class TCNNMinimalistNSTM(nn.Module):
                 per_level_scale=1.5,    
                 fixed_point_pose=False
             )
-            self.bg = tcnn.NetworkWithInputEncoding(n_input_dims=2, n_output_dims=getattr(cfg, 'CHANNELS', 1), encoding_config=encoding_kwargs, network_config=network_kwargs)
+            self.bg = tcnn.NetworkWithInputEncoding(
+                n_input_dims=2,
+                n_output_dims=self.out_channels,
+                encoding_config=encoding_kwargs,
+                network_config=network_kwargs,
+                seed=cfg.SEED,
+            )
         if self.use_pose:
             self.pose = CameraPoseNet(cfg) # 1D hash grid is not supported in TCNN
 

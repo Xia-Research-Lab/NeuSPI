@@ -7,7 +7,7 @@ import numpy as np
 
 DEFAULT_DATA_DIR = Path(
     "results"
-) / "64x64_RandomPoint_S40960_ZoomPaVasculature_DISP_16_ROT_5_FREQ_SHIFT_HZ_5_BW_SHIFT_HZ_2_FREQ_ANGLE_HZ_5_BW_ANGLE_HZ_2" / "nstm_decoupled" / "exp_results_X1"
+) / "64x64_RandomPoint_S40960_ZoomPaVasculature_DISP_16_ROT_5_FREQ_SHIFT_HZ_5_BW_SHIFT_HZ_2_FREQ_ANGLE_HZ_5_BW_ANGLE_HZ_2" / "neuspi" / "exp_results_X1"
 DEFAULT_PIXEL_TO_CM = 9.5 / 64.0
 
 

@@ -1,4 +1,6 @@
 from abc import ABC, abstractmethod
+import random
+
 import torch
 import numpy as np
 from utils.config import Config
@@ -9,6 +11,9 @@ class SPIReconstructor(ABC):
     """Abstract Base Class for SPI Reconstruction Methods."""
     def __init__(self, cfg: Config, img_shape):
         self.cfg = cfg
+        random.seed(cfg.SEED)
+        np.random.seed(cfg.SEED)
+        torch.manual_seed(cfg.SEED)
         self.H, self.W = img_shape
         self.device = cfg.DEVICE
         self.model = None # Concrete classes must initialize this

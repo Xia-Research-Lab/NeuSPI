@@ -32,6 +32,8 @@ def _serializable_config(config):
 
 
 class Config:
+    SEED = 42
+
     def __init__(self, config_path=None):
         self.DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         self.config_path = str(config_path or DEFAULT_CONFIG_PATH)
@@ -39,6 +41,7 @@ class Config:
         self._update_paths()
 
     def load_yaml(self, path):
+        """Load YAML fields as attributes, independent of their section names."""
         with open(path, "r", encoding="utf-8") as f:
             raw = yaml.safe_load(f) or {}
         for key, value in _flatten_dict(raw).items():
@@ -52,6 +55,8 @@ class Config:
             self.RECON_DIR = os.path.join(
                 self.EXP_DIR, "tval3_sliding" + "_SR_" + str(self.TVAL3_SAMPLE_RATIO)
             )
+        elif self.RECON_METHOD == "nstm_decoupled":
+            self.RECON_DIR = os.path.join(self.EXP_DIR, "neuspi")
         else:
             self.RECON_DIR = os.path.join(self.EXP_DIR, self.RECON_METHOD)
 
